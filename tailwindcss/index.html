@@ -1,4 +1,3 @@
-\
 <!DOCTYPE html>
 <html lang="uz">
 
@@ -6,222 +5,989 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
-
-    <script src="https://cdn.tailwindcss.com"></script>
-
-    <link href="https://cdn.jsdelivr.net/npm/remixicon/fonts/remixicon.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
 </head>
 
-<body class=" text-white">
+<body class="bg-light">
 
-    <section
-        class="min-h-screen flex flex-col items-center justify-center text-center px-6 bg-gradient-to-br from-blue-950  to-purple-950">
+    <header class="bg-dark text-light pt-3 pb-5">
+        <div class="container">
+            <nav class="navbar navbar-expand-lg navbar-dark mb-5">
 
-        <h1 class="text-6xl font-extrabold bg-gradient-to-r from-cyan-400 to-pink-500 text-transparent bg-clip-text">
-            Tailwind CSS Masterpiece
-        </h1>
+                <div class="container">
+                    <a class="navbar-brand fw-bold text-warning" href="">
+                        <i class="bi bi-cpu-fill me-2"></i>TechVision
+                    </a>
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                    <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                        <ul class="navbar-nav align-items-center">
+                            <li class="nav-item"><a class="nav-link active" href="">Bosh sahifa</a></li>
+                            <li class="nav-item"><a class="nav-link" href="">Xizmatlar</a></li>
+                            <li class="nav-item"><a class="nav-link" href="">Haqimizda</a></li>
+                            <li class="nav-item"><a class="nav-link" href="">Portfolio</a></li>
+                            <li class="nav-item"><a class="nav-link" href="">Jamoa</a></li>
+                            <li class="nav-item"><a class="nav-link" href="">Narxlar</a></li>
+                            <li class="nav-item"><a class="nav-link" href="">Blog</a></li>
+                            <li class="nav-item"><a class="nav-link me-3" href="">Aloqa</a></li>
+                            <li class="nav-item"><a class="btn btn-warning fw-bold px-4 rounded-pill"
+                                    href="">Boshlash</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </nav>
+            <div class="row align-items-center py-4">
+                <div class="col-6 mb-4 ">
+                    <h1 class=" fw-bold mb-3 d-block">Kelajak </h1>
+                    <h2>biznes quring</h2>
+                    <p class=" text-secondary mb-4">TechVision — raqamli transformatsiya, dasturiy ta'minot ishlab
+                        chiqarish va IT konsalting sohasida yetakchi kompaniya. Biz sizning g'oyangizni haqiqatga
+                        aylantiramiz.</p>
+                    <div class="d-flex gap-3">
+                        <button class="btn btn-warning  fw-bold px-4 rounded-3">Xizmatlarni ko'rish</button>
+                        <button class="btn btn-outline-light  px-4 rounded-3">Portfolio</button>
+                    </div>
+                    <div class="row mt-5 pt-3">
+                        <div class="col-4">
+                            <h3 class="fw-bold text-warning ">500+</h3>
+                            <span class="text-secondary">Mijozlar</span>
+                        </div>
+                        <div class="col-4">
+                            <h3 class="fw-bold text-warning ">8 yil</h3>
+                            <span class="text-secondary">Tajriba</span>
+                        </div>
+                        <div class="col-4">
+                            <h3 class="fw-bold text-warning ">99%</h3>
+                            <span class="text-secondary">Mamnunliksp</span>
+                        </div>
+                    </div>
+                </div>
 
-        <p class="text-gray-400 max-w-xl mt-6">
-            Lorem ipsum dolor sit amet consectetur adipisicing elit.
-            Quisquam, voluptatum aspernatur! Omnis, error excepturi distinctio.
-        </p>
+                <div class="col-6 text-center">
+                    <div class="p-5 bg-secondary  rounded-5 border border-secondary ">
+                        <i class="fa-solid fa-display fs-1 text-warning "></i>
 
-        <div class="flex gap-5 mt-10">
-
-            <button class="px-8 py-3 rounded-full bg-cyan-400 text-black font-semibold">
-                Ko'proq Ko'rish
-            </button>
-
-            <button class="px-8 py-3 rounded-full border border-cyan-500 text-cyan-400">
-                Documentatsiya
-            </button>
-
+                        <i class=" display-1 text-warning mb-4 d-block"></i>
+                        <div class="progress mb-3 bg-dark">
+                            <div class="progress-bar bg-warning" style="width: 85%"></div>
+                        </div>
+                        <div class="progress mb-3 bg-dark">
+                            <div class="progress-bar bg-info" style="width: 70%"></div>
+                        </div>
+                        <div class="progress bg-dark">
+                            <div class="progress-bar bg-success" style="width: 90%"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
         </div>
+    </header>
 
-        <div class="mt-20 text-cyan-400 text-3xl">
-            ↓
+    <div class="bg-warning py-3">
+        <div class="container">
+            <div class="d-flex  justify-content-between align-items-center gap-2 fw-bold text-dark ">
+                <span><i class="bi bi-check-circle-fill me-1"></i> Web Dasturlash</span>
+                <span><i class="bi bi-check-circle-fill me-1"></i> Mobil Ilovalar</span>
+                <span><i class="bi bi-check-circle-fill me-1"></i> Cloud Xizmatlari</span>
+                <span><i class="bi bi-check-circle-fill me-1"></i> AI Yechimlar</span>
+                <span><i class="bi bi-check-circle-fill me-1"></i> Kiberxavfsizlik</span>
+                <span><i class="bi bi-check-circle-fill me-1"></i> DevOps</span>
+                <span><i class="bi bi-check-circle-fill me-1"></i> UI/UX Dizayn</span>
+            </div>
         </div>
+    </div>
 
+    <section class="py-5 bg-light">
+        <div class="container py-4">
+            <div class="text-center mb-5">
+                <span class="badge bg-dark text-warning p-2 px-3 fw-bold mb-3">Xizmatlarimiz</span>
+                <h2 class="fw-bold mb-3">Nima taklif qilamiz?</h2>
+                <p class="text-secondary mx-auto">Bizning keng qamrovli xizmatlar portfeli sizning biznesingizni keyingi
+                    darajaga olib chiqadi.</p>
+            </div>
+
+            <div class="row g-4">
+                <div class="col-4 ">
+                    <div class="card  p-4  shadow bg-light">
+                        <div class="mb-3 text-warning"><i class="bi bi-code-slash fs-1 "></i></div>
+                        <h4 class="fw-bold mb-3">Web Dasturlash</h4>
+                        <p class="text-secondary  mb-4">React, Vue, Angular, Next.js texnologiyalarida zamonaviy va
+                            tez ishlovchi veb-saytlar yaratish.</p>
+                        <ul class="list-unstyled mb-4  text-secondary">
+                            <li><i class="bi bi-check2  me-2"></i> Responsive dizayn</li>
+                            <li><i class="bi bi-check2  me-2"></i> SEO optimizatsiya</li>
+                            <li><i class="bi bi-check2  me-2"></i> Yuqori unumdorlik</li>
+                        </ul>
+                        <button class="btn btn-outline-warning w-50">Batafsil<i
+                                class="bi bi-arrow-right ms-1"></i></button>
+                    </div>
+                </div>
+                <div class="col-4">
+                    <div class="card  p-4 h-100 shadow bg-light">
+                        <div class="mb-3 text-info"><i class="bi bi-phone fs-1"></i></div>
+                        <h4 class="fw-bold mb-3">Mobil Ilovalar</h4>
+                        <p class="text-secondary  mb-4">iOS va Android uchun native va cross-platform mobil
+                            ilovalar ishlab chiqish.</p>
+                        <ul class="list-unstyled mb-4  text-secondary">
+                            <li><i class="bi bi-check2  me-2"></i> React Native</li>
+                            <li><i class="bi bi-check2  me-2"></i> Flutter</li>
+                            <li><i class="bi bi-check2  me-2"></i> App Store / Play Market</li>
+                        </ul>
+                        <button class="btn btn-outline-info w-50">Batafsil <i
+                                class="bi bi-arrow-right ms-1"></i></button>
+                    </div>
+                </div>
+                <div class="col-4">
+                    <div class="card p-4  shadow bg-light">
+                        <div class="mb-3 text-success"><i class="bi bi-cloud-arrow-up fs-1"></i></div>
+                        <h4 class="fw-bold mb-3">Cloud Xizmatlari</h4>
+                        <p class="text-secondary  mb-4">AWS, Google Cloud va Azure platformalarida cloud
+                            infratuzilmasini qurish va boshqarish.</p>
+                        <ul class="list-unstyled mb-4  text-secondary">
+                            <li><i class="bi bi-check2  me-2"></i> Auto-scaling</li>
+                            <li><i class="bi bi-check2  me-2"></i> 24/7 monitoring</li>
+                            <li><i class="bi bi-check2  me-2"></i> Backup & Recovery</li>
+                        </ul>
+                        <button class="btn btn-outline-success w-50">Batafsil <i
+                                class="bi bi-arrow-right ms-1"></i></button>
+                    </div>
+                </div>
+                <div class="col-4">
+                    <div class="card  p-4  shadow bg-light">
+                        <div class="mb-3 text-danger"><i class="bi bi-cpu fs-1"></i></div>
+                        <h4 class="fw-bold mb-3">AI Yechimlar</h4>
+                        <p class="text-secondary  mb-4">Sun'iy intellekt va machine learning yordamida biznes
+                            jarayonlarini avtomatlashtirish.</p>
+                        <ul class="list-unstyled mb-4 text-secondary">
+                            <li><i class="bi bi-check2  me-2"></i> NLP / Chatbot</li>
+                            <li><i class="bi bi-check2  me-2"></i> Computer Vision</li>
+                            <li><i class="bi bi-check2  me-2"></i> Predictive Analytics</li>
+                        </ul>
+                        <button class="btn btn-outline-danger w-50">Batafsil <i
+                                class="bi bi-arrow-right ms-1"></i></button>
+                    </div>
+                </div>
+                <div class="col-4">
+                    <div class="card h-100 p-4 shadow bg-light">
+                        <div class="mb-3 text-primary"><i class="bi bi-shield-lock fs-1"></i></div>
+                        <h4 class="fw-bold mb-3">Kiberxavfsizlik</h4>
+                        <p class="text-secondary  mb-4">Biznesingizni kiberhujumlardan himoya qilish va xavfsizlik
+                            auditini amalga oshirish.</p>
+                        <ul class="list-unstyled mb-4  text-secondary">
+                            <li><i class="bi bi-check me-2"></i> Penetration Testing</li>
+                            <li><i class="bi bi-check me-2"></i> SIEM monitoring</li>
+                            <li><i class="bi bi-check me-2"></i> ISO 27001 muvofiqlik</li>
+                        </ul>
+                        <button class="btn btn-outline-primary w-50">Batafsil <i
+                                class="bi bi-arrow-right ms-1"></i></button>
+                    </div>
+                </div>
+                <div class="col-4">
+                    <div class="card p-4 shadow bg-light">
+                        <div class="mb-3 text-warning"><i class="bi bi-palette fs-1"></i></div>
+                        <h4 class="fw-bold mb-3">UI/UX Dizayn</h4>
+                        <p class="text-secondary  mb-4">Foydalanuvchi tajribasini maksimal darajada yaxshilaydigan
+                            zamonaviy interfeys dizayni.</p>
+                        <ul class="list-unstyled mb-4  text-secondary">
+                            <li><i class="bi bi-check2  me-2"></i> Figma prototip</li>
+                            <li><i class="bi bi-check2  me-2"></i> User Research</li>
+                            <li><i class="bi bi-check2  me-2"></i> Design System</li>
+                        </ul>
+                        <button class="btn btn-outline-warning w-50">Batafsil <i
+                                class="bi bi-arrow-right ms-1"></i></button>
+                    </div>
+                </div>
+            </div>
+        </div>
     </section>
 
-    <section class="py-28 px-10 bg-slate-950">
-
-        <h2
-            class="text-5xl font-bold text-center bg-gradient-to-r from-pink-500 to-purple-400 text-transparent bg-clip-text">
-            Tailwindning barcha qudrati
-        </h2>
-
-        <div class="grid grid-cols-3 gap-8 mt-20">
-
-            <div class="border border-purple-600 rounded-2xl p-8 bg-slate-900">
-
-                <div
-                    class="w-12 h-12 rounded-xl bg-purple-500/20 flex items-center justify-center text-purple-400 text-2xl">
-                    ⚡
+    <div class="bg-dark text-light py-5 text-center">
+        <div class="container py-3">
+            <div class="row g-4">
+                <div class="col-3">
+                    <i class="bi bi-people-fill text-warning mb-2"></i>
+                    <h2 class="fw-bold text-warning ">500+</h2>
+                    <p class="text-secondary ">Mamnun mijozlar</p>
                 </div>
-
-                <h3 class="text-2xl font-bold mt-6">
-                    Tez va zamonaviy
-                </h3>
-
-                <p class="text-gray-400 mt-4 leading-7">
-                    Lorem ipsum dolor sit amet consectetur adipisicing elit.
-                    Architecto provident.
-                </p>
-
-            </div>
-
-            <div class="border border-blue-600 rounded-2xl p-8 bg-slate-900">
-
-                <div
-                    class="w-12 h-12 rounded-xl bg-blue-500/20 flex items-center justify-center text-blue-400 text-2xl">
-                    💻
+                <div class="col-3">
+                    <i class="bi bi-folder-check text-info mb-2"></i>
+                    <h2 class="fw-bold text-info ">1200+</h2>
+                    <p class="text-secondary">Yakunlangan loyihalar</p>
                 </div>
-
-                <h3 class="text-2xl font-bold mt-6">
-                    Responsive Dizayn
-                </h3>
-
-                <p class="text-gray-400 mt-4 leading-7">
-                    Lorem ipsum dolor sit amet consectetur adipisicing elit.
-                    Architecto provident.
-                </p>
-
-            </div>
-
-            <div class="border border-cyan-600 rounded-2xl p-8 bg-slate-900">
-
-                <div
-                    class="w-12 h-12 rounded-xl bg-cyan-500/20 flex items-center justify-center text-cyan-400 text-2xl">
-                    🌙
+                <div class="col-3">
+                    <i class="bi bi-globe2 text-success  mb-2"></i>
+                    <h2 class="fw-bold text-success ">30+</h2>
+                    <p class="text-secondary ">Davlatlar</p>
                 </div>
-
-                <h3 class="text-2xl font-bold mt-6">
-                    Dark Mode
-                </h3>
-
-                <p class="text-gray-400 mt-4 leading-7">
-                    Lorem ipsum dolor sit amet consectetur adipisicing elit.
-                    Architecto provident.
-                </p>
-
+                <div class="col-3">
+                    <i class="bi bi-trophy-fill text-danger  mb-2"></i>
+                    <h2 class="fw-bold text-danger ">50+</h2>
+                    <p class="text-secondary ">Mukofotlar</p>
+                </div>
             </div>
-
         </div>
+    </div>
 
+    <section class="py-5 bg-light">
+        <div class="container py-4">
+            <div class="row align-items-center g-5">
+                <div class="col-6">
+                    <div class="row g-3">
+                        <div class="col-6">
+                            <div class="card bg-warning  p-4 text-center rounded-4 ">
+                                <i class="bi bi-lightbulb-fill fs-1 text-dark mb-2"></i>
+                                <h5 class="fw-bold text-dark">Innovatsiya</h5>
+                            </div>
+                        </div>
+                        <div class="col-6">
+                            <div class="card bg-dark  p-4 text-center text-light rounded-4 ">
+                                <i class="bi bi-gear-fill fs-1 text-warning mb-2"></i>
+                                <h5 class="fw-bold">Sifat</h5>
+                            </div>
+                        </div>
+                        <div class="col-6">
+                            <div class="card bg-dark p-4 text-center text-light rounded-4">
+                                <i class="bi bi-hand-thumbs-up-fill fs-1 text-warning mb-2"></i>
+                                <h5 class="fw-bold">Ishonch</h5>
+                            </div>
+                        </div>
+                        <div class="col-6">
+                            <div class="card bg-warning p-4 text-center rounded-4">
+                                <i class="bi bi-rocket-takeoff-fill fs-1 text-dark mb-2"></i>
+                                <h5 class="fw-bold text-dark">Tezlik</h5>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-6">
+                    <span class="badge bg-warning text-dark p-2 px-3 fw-bold mb-3">Biz haqimizda</span>
+                    <h2 class="fw-bold mb-3">2016 yildan beri texnologiya sohasida</h2>
+                    <p class="text-secondary mb-4">TechVision 2016 yilda Toshkentda tashkil etilgan bo'lib, hozirda
+                        O'rta Osiyo mintaqasining eng yirik IT kompaniyalaridan biriga aylandi. Bizning 150+ nafar
+                        mutaxassisdan iborat jamoamiz mijozlarga eng yaxshi texnologik yechimlarni taqdim etadi.</p>
+                    <p class="text-secondary mb-4">Biz nafaqat kod yozamiz — biz biznesingiz uchun raqamli kelajak
+                        quramiz. Har bir loyihaga alohida e'tibor va professional yondashuv bilan qaraymiz.</p>
+
+                    <div class="mb-3">
+                        <div class="d-flex justify-content-between mb-1">
+                            <span class="fw-bold text-dark">Web Dasturlash</span>
+                            <span class="fw-bold text-warning">95%</span>
+                        </div>
+                        <div class="progress">
+                            <div class="progress-bar bg-warning" style="width: 95%"></div>
+                        </div>
+                    </div>
+                    <div class="mb-3">
+                        <div class="d-flex justify-content-between mb-1">
+                            <span class="fw-bold text-dark">Mobil Ilovalar</span>
+                            <span class="fw-bold text-info">88%</span>
+                        </div>
+                        <div class="progress">
+                            <div class="progress-bar bg-info" style="width: 88%"></div>
+                        </div>
+                    </div>
+                    <div class="mb-4">
+                        <div class="d-flex justify-content-between mb-1">
+                            <span class="fw-bold text-dark">Cloud & DevOps</span>
+                            <span class="fw-bold text-success">92%</span>
+                        </div>
+                        <div class="progress">
+                            <div class="progress-bar bg-success" style="width: 92%"></div>
+                        </div>
+                    </div>
+                    <button class="btn btn-dark   px-4 fw-bold rounded-3">Biz bilan bog'laning</button>
+                </div>
+            </div>
+        </div>
     </section>
 
-    \ <section class="py-28 px-10 bg-slate-950">
 
-        <h2 class="text-5xl font-bold text-center">
-            Tariflar
-        </h2>
-
-        <div class="grid grid-cols-3 gap-10 mt-20">
-
-            <div class="bg-slate-900 rounded-3xl p-10 border border-slate-700">
-
-                <h3 class="text-2xl font-semibold text-center">
-                    Free
-                </h3>
-
-                <div class="text-center mt-8">
-                    <span class="text-6xl font-bold">0</span>
-                    <span class="text-gray-400">/oy</span>
+    <section class="py-5 bg-light">
+        <div class="container py-4">
+            <div class="text-center mb-5">
+                <span class="badge bg-dark text-warning p-2 px-3 fw-bold mb-3">Portfolio</span>
+                <h2 class=" fw-bold mb-3">Bizning ishlarimiz</h2>
+                <p class="text-secondary mx-auto">Muvaffaqiyatli amalga oshirilgan loyihalardan namunalar.</p>
+                <div class="">
+                    <a href="" class="btn btn-dark m-3">Barchasi</a>
+                    <a href="" class="text-primary text-decoration-none m-3">Web</a>
+                    <a href="" class="text-primary text-decoration-none m-3">Mobil</a>
+                    <a href="" class="text-primary text-decoration-none m-3">Dizayn</a>
                 </div>
-
-                <ul class="mt-10 space-y-4 text-gray-300">
-                    <li>✅ Lorem ipsum dolor</li>
-                    <li>✅ Lorem ipsum dolor sit</li>
-                    <li>❌ Lorem ipsum sit</li>
-                </ul>
-
-                <button class="w-full mt-12 py-4 rounded-xl bg-slate-800 text-white font-semibold">
-                    Boshlash
-                </button>
-
             </div>
 
-            <div class="bg-gradient-to-b from-violet-600 to-pink-500 rounded-3xl p-10 relative">
-
-                <div
-                    class="absolute top-5 right-5 bg-yellow-400 text-black text-sm px-4 py-1 rounded-full font-semibold">
-                    Eng Mashhur
+            <div class="row g-4">
+                <div class=" col-4">
+                    <div class="card h-100  shadow  rounded-4">
+                        <div class="bg-dark text-center py-5">
+                            <i class="bi bi-cart3 text-warning display-1 py-4 d-block"></i>
+                        </div>
+                        <div class="card-body p-4 bg-light">
+                            <div class="d-flex justify-content-between mb-2">
+                                <h5 class="fw-bold">E-Commerce Platforma</h5>
+                                <span class="badge bg-warning text-dark">Web</span>
+                            </div>
+                            <p class="text-secondary mb-3">Lorem ipsum dolor sit amet consectetur adipisicing elit. Ex
+                                quod, autem beatae earum ea quo.</p>
+                            <div class="d-flex gap-2">
+                                <span class="badge bg-light text-secondary border">React</span>
+                                <span class="badge bg-light text-secondary border">Node.js</span>
+                                <span class="badge bg-light text-secondary border">PostgreSQL</span>
+                            </div>
+                        </div>
+                    </div>
                 </div>
-
-                <h3 class="text-2xl font-semibold text-center">
-                    Pro
-                </h3>
-
-                <div class="text-center mt-8">
-                    <span class="text-6xl font-bold">29</span>
-                    <span>/oy</span>
+                <div class="col-4">
+                    <div class="card shadow  rounded-4">
+                        <div class="bg-info text-center py-5">
+                            <i class="bi bi-hospital text-light display-1 py-4 d-block"></i>
+                        </div>
+                        <div class="card-body p-4 bg-light">
+                            <div class="d-flex justify-content-between mb-2">
+                                <h5 class="fw-bold ">Tibbiyot Tizimi</h5>
+                                <span class="badge bg-info text-light">Web</span>
+                            </div>
+                            <p class="text-secondary mb-3">Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                                Excepturi mollitia sit, alias id necessitatibus facere.</p>
+                            <div class="d-flex gap-2">
+                                <span class="badge bg-light text-secondary border">Vue.js</span>
+                                <span class="badge bg-light text-secondary border">Laravel</span>
+                                <span class="badge bg-light text-secondary border">MySQL</span>
+                            </div>
+                        </div>
+                    </div>
                 </div>
-
-                <ul class="mt-10 space-y-4">
-                    <li>✅ Lorem ipsum dolor sit amet</li>
-                    <li>✅ Lorem ipsum dolor sit</li>
-                    <li>✅ Lorem ipsum dolor</li>
-                </ul>
-
-                <button class="w-full mt-12 py-4 rounded-xl bg-white text-pink-600 font-bold">
-                    Tanlash
-                </button>
-
+                <div class="col-4">
+                    <div class="card   shadow  rounded-4">
+                        <div class="bg-success text-center py-5">
+                            <i class="bi bi-bank text-light display-1 py-4 d-block"></i>
+                        </div>
+                        <div class="card-body p-4 bg-white">
+                            <div class="d-flex justify-content-between mb-2">
+                                <h5 class="fw-bold ">Fintech Ilova</h5>
+                                <span class="badge bg-success text-light">Mobil</span>
+                            </div>
+                            <p class="text-secondary  mb-3">Lorem ipsum dolor sit amet, consectetur adipisicing elit.
+                                Autem dicta dolorem quaerat sequi magni porro?</p>
+                            <div class="d-flex gap-2">
+                                <span class="badge bg-light text-secondary border">Flutter</span>
+                                <span class="badge bg-light text-secondary border">Django</span>
+                                <span class="badge bg-light text-secondary border">Redis</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-4">
+                    <div class="card shadow  rounded-4">
+                        <div class="bg-danger text-center py-5">
+                            <i class="bi bi-mortarboard text-light display-1 py-4 d-block"></i>
+                        </div>
+                        <div class="card-body p-4 bg-light">
+                            <div class="d-flex justify-content-between mb-2">
+                                <h5 class="fw-bold ">Online Ta'lim</h5>
+                                <span class="badge bg-danger text-light">Web</span>
+                            </div>
+                            <p class="text-secondary  mb-3">Lorem ipsum dolor sit amet, consectetur adipisicing elit.
+                                Ullam saepe dolorum eveniet, non itaque corporis.</p>
+                            <div class="d-flex gap-2">
+                                <span class="badge bg-light text-secondary border">Next.js</span>
+                                <span class="badge bg-light text-secondary border">FastAPI</span>
+                                <span class="badge bg-light text-secondary border">AWS</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-4">
+                    <div class="card shadow  rounded-4">
+                        <div class="bg-secondary text-center py-5">
+                            <i class="bi bi-truck text-white display-1 py-4 d-block"></i>
+                        </div>
+                        <div class="card-body p-4 bg-light">
+                            <div class="d-flex justify-content-between mb-2">
+                                <h5 class="fw-bold ">Logistika Tizimi</h5>
+                                <span class="badge bg-secondary text-white">Web+Mobil</span>
+                            </div>
+                            <p class="text-secondary mb-3">Lorem ipsum dolor sit amet consectetur adipisicing elit. A
+                                fugiat consectetur, eaque sunt praesentium omnis?</p>
+                            <div class="d-flex gap-2">
+                                <span class="badge bg-light text-secondary border">Angular</span>
+                                <span class="badge bg-light text-secondary border">Spring Boot</span>
+                                <span class="badge bg-light text-secondary border">Kubernetes</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-4">
+                    <div class="card  shadow  rounded-4">
+                        <div class="bg-warning text-center py-5">
+                            <i class="bi bi-graph-up-arrow text-dark display-1 py-4 d-block"></i>
+                        </div>
+                        <div class="card-body p-4 bg-light">
+                            <div class="d-flex justify-content-between mb-2">
+                                <h5 class="fw-bold ">Analytics Dashboard</h5>
+                                <span class="badge bg-warning text-dark">Dizayn</span>
+                            </div>
+                            <p class="text-secondary  mb-3">Lorem ipsum dolor sit amet, consectetur adipisicing elit.
+                                Voluptatum, placeat veritatis blanditiis explicabo rem expedita.</p>
+                            <div class="d-flex gap-2">
+                                <span class="badge bg-light text-secondary border">D3.js</span>
+                                <span class="badge bg-light text-secondary border">Python</span>
+                                <span class="badge bg-light text-secondary border">Tableau</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
             </div>
-
-            <div class="bg-slate-900 rounded-3xl p-10 border border-slate-700">
-
-                <h3 class="text-2xl font-semibold text-center">
-                    Enterprise
-                </h3>
-
-                <div class="text-center mt-8">
-                    <span class="text-6xl font-bold">99</span>
-                    <span class="text-gray-400">/oy</span>
-                </div>
-
-                <ul class="mt-10 space-y-4 text-gray-300">
-                    <li>✅ Lorem ipsum dolor sit</li>
-                    <li>✅ Lorem ipsum dolor sit amet</li>
-                    <li>✅ Lorem ipsum dolor</li>
-                </ul>
-
-                <button
-                    class="w-full mt-12 py-4 rounded-xl bg-gradient-to-r from-purple-500 to-pink-500 text-white font-semibold">
-                    Bog'lanish
-                </button>
-
-            </div>
-
         </div>
-
     </section>
 
-    <footer class="py-12 text-center bg-black border-t border-slate-800">
+    <section class="py-5 bg-light">
+        <div class="container py-4">
+            <div class="text-center mb-5">
+                <span class="badge bg-warning text-dark p-2 px-3 fw-bold mb-3">Jamoamiz</span>
+                <h2 class="fw-bold mb-3">Mutaxassislar jamoasi</h2>
+                <p class="text-secondary mx-auto">Bizning kuchli va tajribali mutaxassislarimiz bilan tanishing.</p>
+            </div>
 
-        <h3 class="text-xl font-semibold">
-            Tailwind CSS bilan yaratilgan ❤️
-        </h3>
-
-        <p class="text-gray-500 mt-4">
-            2025 © Barcha huquqlar himoyalangan.
-        </p>
-
-        <div class="flex justify-center gap-6 mt-6 text-3xl">
-            <a href="#" class="text-sky-400">
-                <i class="ri-twitter-x-fill"></i>
-            </a>
-            <a href="#" class="text-white">
-                <i class="ri-github-fill"></i>
-            </a>
-
-
-
+            <div class="row g-4 justify-content-center text-center">
+                <div class="col-3">
+                    <div class="card shadow p-4 bg-light rounded-4">
+                        <div class="mx-auto mb-3 bg-dark text-light rounded-circle d-flex align-items-center justify-content-center"
+                            style="width: 90px; height: 90px;">
+                            <i class="bi bi-person-fill fs-1 text-warning"></i>
+                        </div>
+                        <h5 class="fw-bold mb-1">Alisher Karimov</h5>
+                        <span class="text-warning fw-bold mb-3 ">CEO & Co-Founder</span>
+                        <p class="text-secondary  mb-4">10+ yillik IT sohasida tajriba. Stanford University
+                            bitiruvchisi.</p>
+                        <div class="d-flex justify-content-center gap-2 mt-auto">
+                            <a href="" class="btn btn-outline-secondary rounded-circle"><i
+                                    class="bi bi-linkedin"></i></a>
+                            <a href="" class="btn btn-outline-secondary rounded-circle"><i
+                                    class="bi bi-twitter-x"></i></a>
+                            <a href="" class="btn btn-outline-seconda rounded-circle"><i class="bi bi-github"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-3">
+                    <div class="card shadow p-4 bg-light rounded-4">
+                        <div class="mx-auto mb-3 bg-info text-light rounded-circle d-flex align-items-center justify-content-center"
+                            style="width: 90px; height: 90px;">
+                            <i class="bi bi-person-fill fs-1 text-light"></i>
+                        </div>
+                        <h5 class="fw-bold mb-1">Malika Yusupova</h5>
+                        <span class="text-info fw-bold mb-3">CTO</span>
+                        <p class="text-secondary mb-4">Cloud arxitekturasi va DevOps mutaxassisi. Google
+                            sertifikatlangan.</p>
+                        <div class="d-flex justify-content-center gap-2 mt-auto">
+                            <a href="" class="btn btn-outline-secondary  rounded-circle"><i
+                                    class="bi bi-linkedin"></i></a>
+                            <a href="" class="btn btn-outline-secondary  rounded-circle"><i
+                                    class="bi bi-twitter-x"></i></a>
+                            <a href="" class="btn btn-outline-secondary  rounded-circle"><i
+                                    class="bi bi-github"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-3">
+                    <div class="card shadow p-4 bg-light rounded-4">
+                        <div class="mx-auto mb-3 bg-success text-light rounded-circle d-flex align-items-center justify-content-center"
+                            style="width: 90px; height: 90px;">
+                            <i class="bi bi-person-fill fs-1 text-light"></i>
+                        </div>
+                        <h5 class="fw-bold mb-1">Jamshid Toshmatov</h5>
+                        <span class="text-success fw-bold mb-3 ">Lead Developer</span>
+                        <p class="text-secondary  mb-4">Full-stack dasturchi. React va Node.js bo'yicha 7 yillik
+                            tajriba.</p>
+                        <div class="d-flex justify-content-center gap-2 mt-auto">
+                            <a href="" class="btn btn-outline-secondary  rounded-circle"><i
+                                    class="bi bi-linkedin"></i></a>
+                            <a href="" class="btn btn-outline-secondary  rounded-circle"><i
+                                    class="bi bi-twitter-x"></i></a>
+                            <a href="" class="btn btn-outline-secondary  rounded-circle"><i
+                                    class="bi bi-github"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-3">
+                    <div class="card shadow p-4 bg-light rounded-4">
+                        <div class="mx-auto mb-3 bg-danger text-light rounded-circle d-flex align-items-center justify-content-center"
+                            style="width: 90px; height: 90px;">
+                            <i class="bi bi-person-fill fs-1 text-light"></i>
+                        </div>
+                        <h5 class="fw-bold mb-1">Nilufar Rahimova</h5>
+                        <span class="text-danger fw-bold mb-3">UI/UX Lead</span>
+                        <p class="text-sec" dary mb-4">Figma va Adobe XD mutaxassisi. 200+ loyih tajribasi.</p>
+                        <div class="d-flex justify-content-center gap-2 mt-auto">
+                            <a href="" class="btn btn-outline-secondary rounded-circle"><i
+                                    class="bi bi-linkedin"></i></a>
+                            <a href="" class="btn btn-outline-secondary rounded-circle"><i
+                                    class="bi bi-twitter-x"></i></a>
+                            <a href="" class="btn btn-outline-secondary rounded-circle"><i class="bi bi-github"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
         </div>
+    </section>
 
-    </footer>
+    <section class="py-5 text-center bg-dark">
+        <div class="container py-5">
+            <span class="badge bg-warning text-dark px-3 py-2 mb-3  fw-bold rounded-2">Mijozlar fikri</span>
 
+            <h2 class="display-4 fw-bold mb-5 text-light">Ular nima deydi?</h2>
+
+            <div id="Carouselll" class="carousel slide">
+
+
+
+                <div class="carousel-inner">
+
+                    <div class="carousel-item active">
+                        <div class="text-warning display-1 mb-3">
+                            <i class="bi bi-quote"></i>
+                        </div>
+                        <p class="fs-5 text-secondary mx-auto mb-4">
+                            "TechVision jamoasi bizning e-commerce platformamizni 3 oyda muvaffaqiyatli amalga oshirdi.
+                            Professional yondashuv va o'z vaqtida yetkazib berish — biz kutgandan ham yaxshi natija
+                            oldik!"
+                        </p>
+                        <i class="bi bi-person-fill fs-4 bg-warning p-2 rounded-circle"></i>
+                        <h5 class="fw-bold mb-1">Bobur Nazarov</h5>
+                        <p class="text-secondary mb-3">CEO, UzMart.uz</p>
+                        <div class="text-warning fs-5 mb-4">
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                        </div>
+                    </div>
+
+                    <div class="carousel-item">
+                        <div class="text-warning mb-3">
+                            <i class="bi bi-quote"></i>
+                        </div>
+                        <p class="fs-5 text-secondary mx-auto mb-4">
+                            "TechVision jamoasi bizning e-commerce platformamizni 3 oyda muvaffaqiyatli amalga oshirdi.
+                            Professional yondashuv va o'z vaqtida yetkazib berish — biz kutgandan ham yaxshi natija
+                            oldik!"
+                        </p>
+                        <i class="bi bi-person-fill fs-4 bg-warning p-2 rounded-circle"></i>
+                        <h5 class="fw-bold mb-1">Bobur Nazarov</h5>
+                        <p class="text-secondary mb-3">CEO, UzMart.uz</p>
+                        <div class="text-warning fs-5 mb-4">
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                        </div>
+                    </div>
+
+                    <div class="carousel-item">
+                        <div class="text-warning display-1 mb-3">
+                            <i class="bi bi-quote"></i>
+                        </div>
+                        <p class="fs-5 fst-italic text-secondary mx-auto mb-4">
+                            "TechVision jamoasi bizning e-commerce platformamizni 3 oyda muvaffaqiyatli amalga oshirdi.
+                            Professional yondashuv va o'z vaqtida yetkazib berish — biz kutgandan ham yaxshi natija
+                            oldik!"
+                        </p>
+                        <i class="bi bi-person-fill fs-4 bg-warning p-2 rounded-circle"></i>
+                        <h5 class="fw-bold mb-1">Bobur Nazarov</h5>
+                        <p class="text-secondary mb-3">CEO, UzMart.uz</p>
+                        <div class="text-warning fs-5 mb-4">
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                        </div>
+                    </div>
+
+                </div>
+
+                <button class="carousel-control-prev" type="button" data-bs-target="#Carouselll" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon"></span>
+
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#Carouselll" data-bs-slide="next">
+                    <span class="carousel-control-next-icon"></span>
+                </button>
+                <div class="carousel-indicators position-relative mb-4">
+                    <button type="button" data-bs-target="#Carouselll" data-bs-slide-to="0"
+                        class="active bg-warning"></button>
+                    <button type="button" data-bs-target="#Carouselll" data-bs-slide-to="1"
+                        class="bg-secondary"></button>
+                    <button type="button" data-bs-target="#Carouselll" data-bs-slide-to="2"
+                        class="bg-secondary"></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-5 bg-light">
+        <div class="container py-4">
+            <div class="text-center mb-5">
+                <span class="badge bg-dark text-warning p-2 px-3 fw-bold mb-3">Narxlar</span>
+                <h2 class="fw-bold mb-3">Qulay tariflar</h2>
+                <p class="text-secondary mx-auto">Har qanday biznes uchun mos tarif rejasi. Yashirin to'lovlar yo'q.</p>
+                <div class="btn-group mt-3 bg-light p-1 rounded-pill border">
+                    <button type="button" class="btn btn-dark fw-bold rounded-pill px-4">Oylik</button>
+                    <button type="button" class="btn btn-outline-secondary border-0 fw-bold px-4">Yillik <span
+                            class="badge bg-success ms-1">-20%</span></button>
+                </div>
+            </div>
+
+            <div class="row g-4 align-items-center">
+                <div class="col-4">
+                    <div class="card border p-4 text-start bg-light">
+                        <h4 class="fw-bold mb-1">Starter</h4>
+                        <div class="mb-3"><span class="display-5 fw-bold text-dark">$1999</span>
+                            <span class="text-secondary">/oy</span>
+                        </div>
+                        <p class="text-secondary  mb-4">Kichik biznes va startaplar uchun ideal boshlang'ich paket.
+                        </p>
+                        <ul class="list-unstyled mb-4 text-secondary">
+                            <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i> 5 ta sahifa
+                                veb-sayt</li>
+                            <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i> Responsive dizayn
+                            </li>
+                            <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i> 3 oy texnik
+                                yordam</li>
+                            <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i> SSL sertifikat
+                            </li>
+                            <li class="mb-2 text-muted "><i class="bi bi-x-circle me-2"></i> Mobil ilova</li>
+                            <li class="mb-2 text-muted"><i class="bi bi-x-circle me-2"></i> 24/7 yordam</li>
+                        </ul>
+                        <button class="btn btn-outline-dark w-100 fw-bold rounded-3">Tanlash</button>
+                    </div>
+                </div>
+                <div class="col-4">
+                    <div class="card   p-4 text-start bg-light shadow">
+                        <h2 class="badge bg-warning text-dark align-self-start mb-3 fw-bold p-2 w-100"><i
+                                class="bi bi-star-fill me-1 w-100"></i> ENG MASHHUR</h2>
+                        <h4 class="fw-bold mb-1">Professional</h4>
+                        <div class="mb-3">
+                            <span class="display-5 fw-bold text-dark">$799</span>
+                            <span class="text-secondary">/oy</span>
+                        </div>
+                        <p class="text-secondary mb-4">O'rta biznes uchun keng qamrovli raqamli paket.</p>
+                        <ul class="list-unstyled mb-4 text-secondary">
+                            <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i> 20 ta sahifa
+                                veb-sayt</li>
+                            <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i> Mobil ilova (iOS
+                                + Android)</li>
+                            <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i> 12 oy texnik
+                                yordam</li>
+                            <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i> SSL + CDN</li>
+                            <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i> SEO optimizatsiya
+                            </li>
+                            <li class="mb-2 text-muted"><i class="bi bi-x-circle me-2"></i>Dedicated server</li>
+                        </ul>
+                        <button class="btn btn-warning w-100 fw-bold rounded-3">Tanlash</button>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <div class="card border p-4 text-start bg-dark text-light">
+                        <h4 class="fw-bold mb-1 text-light">Enterprise</h4>
+                        <div class="mb-3">
+                            <span class="display-5 fw-bold text-light">$1999</span>
+                            <span class="text-secondary">/oy</span>
+                        </div>
+                        <p class="text-secondary  mb-4">Yirik korxonalar uchun to'liq texnologik hamkorlik.</p>
+                        <ul class="list-unstyled mb-4 text-secondary">
+                            <li class="mb-2"><i class="bi bi-check-circle-fill text-warning me-2"></i> Cheksiz sahifalar
+                            </li>
+                            <li class="mb-2"><i class="bi bi-check-circle-fill text-warning me-2"></i> Barcha
+                                platformalar</li>
+                            <li class="mb-2"><i class="bi bi-check-circle-fill text-warning me-2"></i> 24/7 Premium
+                                yordam</li>
+                            <li class="mb-2"><i class="bi bi-check-circle-fill text-warning me-2"></i> Dedicated server
+                            </li>
+                            <li class="mb-2"><i class="bi bi-check-circle-fill text-warning me-2"></i> AI integratsiya
+                            </li>
+                            <li class="mb-2"><i class="bi bi-check-circle-fill text-warning me-2"></i> SLA kafolati</li>
+                        </ul>
+                        <button class="btn btn-warning w-100 fw-bold rounded-3">Tanlash</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-5 bg-light">
+        <div class="container py-4">
+            <div class="row align-items-center g-5">
+                <div class="col-4">
+                    <span class="badge bg-warning text-dark p-2 px-3 fw-bold mb-3">FAQ</span>
+                    <h2 class="fw-bold mb-3">Ko'p so'raladigan savollar</h2>
+                    <p class="text-secondary mb-4">Javob topa olmadingizmi? Biz bilan bevosita bog'laning.</p>
+                    <button class="btn btn-dark fw-bold rounded-3">Savol berish <i
+                            class="bi bi-arrow-right ms-1"></i></button>
+                </div>
+                <div class="col-8">
+                    <div class="accordion  " id="faqAccordion">
+                        <div class="accordion-item  mb-3 border rounded-3   bg-light">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button fw-bold bg-light" type="button"
+                                    data-bs-toggle="collapse" data-bs-target="#faq1">
+                                    Loyiha qancha vaqtda tayyor bo'ladi?
+                                </button>
+                            </h2>
+                            <div id="faq1" class="accordion-collapse collapse " data-bs-parent="#faqAccordion">
+                                <div class="accordion-body text-secondary ">
+                                    Lorem ipsum dolor, sit amet consectetur adipisicing elit. Eius hic consequatur quas
+                                    necessitatibus, laborum doloremque?
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item  mb-3 border rounded-3   bg-light">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed fw-bold bg-light" type="button"
+                                    data-bs-toggle="collapse" data-bs-target="#faq2">
+                                    To'lov qanday amalga oshiriladi?
+                                </button>
+                            </h2>
+                            <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body text-secondary ">
+                                    Lorem, ipsum dolor sit amet consectetur adipisicing elit. Exercitationem amet iusto
+                                    illum voluptas, facere praesentium?
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item  mb-3 border rounded-3  bg-light">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed fw-bold bg-light" type="button"
+                                    data-bs-toggle="collapse" data-bs-target="#faq3">
+                                    Loyiha tugagach texnik yordam bormi?
+                                </button>
+                            </h2>
+                            <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body text-secondary">
+                                    Lorem ipsum dolor sit amet consectetur adipisicing elit. Quidem architecto vitae
+                                    dolor delectus id rem?
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item  mb-3 border rounded-3  bg-light">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed fw-bold bg-light" type="button"
+                                    data-bs-toggle="collapse" data-bs-target="#faq4">
+                                    Loyiha kodlari bizga o'tkaziladimi?
+                                </button>
+                            </h2>
+                            <div id="faq4" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body text-secondary ">
+                                    Lorem ipsum, dolor sit amet consectetur adipisicing elit. Vitae nulla laudantium,
+                                    repellendus ullam sed enim?
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item  mb-3 border rounded-3   bg-light">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed fw-bold bg-light" type="button"
+                                    data-bs-toggle="collapse" data-bs-target="#faq5">
+                                    Xorijiy milozlar bilan ham ishlaysizmi?
+                                </button>
+                            </h2>
+                            <div id="faq5" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body text-secondary">
+                                    Lorem ipsum dolor sit, amet consectetur adipisicing elit. Ipsa beatae, magni
+                                    recusandae voluptatum id magnam.
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-5 bg-light">
+        <div class="container py-4">
+            <div class="text-center mb-5">
+                <span class="badge bg-dark text-warning p-2 px-3 fw-bold mb-3">Blog</span>
+                <h2 class="fw-bold mb-3">So'nggi maqolalar</h2>
+                <p class="text-secondary mx-auto">IT sohasidagi eng yangi yangiliklar va namaliy maslahatlar.</p>
+            </div>
+
+            <div class="row g-4">
+                <div class="col-4">
+                    <div class="card shadow rounded-4">
+                        <div class="bg-dark text-center py-5">
+                            <i class="bi bi-cpu text-warning display-3 py-2"></i>
+                        </div>
+                        <div class="card-body  bg-light">
+                            <div class="d-flex align-items-center mb-2">
+                                <span class="badge bg-warning text-dark me-2">AI</span>
+                                <span><i class="bi bi-clock me-1"></i> 5 daqiqa o'qish</span>
+                            </div>
+                            <h5 class="fw-bold mb-3">2026 yilda AI biznesingizni qanday o'zgartiradi?</h5>
+                            <div class="d-flex align-items-center mt-4">
+                                <i class="bi bi-person-circle fs-4 me-2"></i>
+                                <div>
+                                    <span class="fw-bold text-dark d-block">A. Karimov</span>
+                                    <span>15 Apr 2026</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-4">
+                    <div class="card shadow rounded-4 h-100">
+                        <div class="bg-info text-center py-5">
+                            <i class="bi bi-shield-check text-light display-3 py-2"></i>
+                        </div>
+                        <div class="card-body bg-light">
+                            <div class="d-flex align-items-center mb-2">
+                                <span class="badge bg-info text-light me-2">Security</span>
+                                <span><i class="bi bi-clock me-1"></i> 7 daqiqa o'qish</span>
+                            </div>
+                            <h5 class="fw-bold mb-3">Kiberxavfsizlikning 10 ta asosiy qoidasi</h5>
+                            <div class="d-flex align-items-center mt-4">
+                                <i class="bi bi-person-circle fs-4 me-2"></i>
+                                <div>
+                                    <span class="fw-bold text-dark d-block">M. Yusupova</span>
+                                    <span>8 Apr 2026</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-4">
+                    <div class="card shadow rounded-4 ">
+                        <div class="bg-success text-center py-5">
+                            <i class="bi bi-cloud-check text-light display-3 py-2"></i>
+                        </div>
+                        <div class="card-body bg-light">
+                            <div class="d-flex align-items-center mb-2">
+                                <span class="badge bg-success text-light me-2">Cloud</span>
+                                <span><i class="bi bi-clock me-1"></i> 6 daqiqa o'qish</span>
+                            </div>
+                            <h5 class="fw-bold mb-3">Cloud migratsiya: bosqichma-bosqich qo'llanma</h5>
+                            <div class="d-flex align-items-center mt-4">
+                                <i class="bi bi-person-circle fs-4 me-2"></i>
+                                <div>
+                                    <span class="fw-bold text-dark d-block">J. Toshmatov</span>
+                                    <span>1 Apr 2026</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="text-center mt-5">
+                <button class="btn btn-dark fw-bold rounded-3 px-4">Barcha maqolalar <i
+                        class="bi bi-arrow-right ms-1"></i></button>
+            </div>
+        </div>
+    </section>
+
+
+    <section class="py-5 bg-light border-top">
+        <div class="container">
+            <div class="row align-items-center justify-content-center g-4 text-center">
+                <div class="col text-secondary fs-2"><i class="bi bi-microsoft me-2"></i>Microsoft</div>
+                <div class="col text-secondary fs-2"><i class="bi bi-google me-2"></i>Google</div>
+                <div class="col text-secondary fs-2"><i class="bi bi-amazon me-2"></i>AWS</div>
+                <div class="col text-secondary fs-2"><i class="bi bi-github me-2"></i>GitHub</div>
+                <div class="col text-secondary fs-2"><i class="bi bi-slack me-2"></i>Slack</div>
+            </div>
+        </div>
+    </section>
+
+    <section class="bg-warning text-dark py-5 text-center text-start">
+        <div class="container py-3">
+            <div class="row align-items-center g-4 ">
+                <div class="col-12">
+                    <h2 class="fw-bold mb-2">Loyihangizni boshlashga tayyormisiz?</h2>
+                    <p>Bugun biz bilan bog'laning va bepul konsultatsiya oling. G'oyangizni haqiqatga aylantiramiz!</p>
+                </div>
+                <div class="col-12">
+                    <button class="btn btn-dark  px-4 me-2 rounded-3 fw-bold">Bepul konsultatsiya</button>
+                    <a href="" class="btn btn-outline-dark  px-4 rounded-3 fw-bold"><i
+                            class="bi bi-telephone-fill me-1"></i> +998 90 123 45 67</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-5 bg-light">
+        <div class="container py-4">
+            <div class="text-center mb-5">
+                <span class="badge bg-warning text-dark p-2 px-3 fw-bold mb-3">Aloqa</span>
+                <h2 class="fw-bold mb-3">Biz bilan bog'laning</h2>
+                <p class="text-secondary mx-auto">Savol, taklif yoki hamkorlik uchun murojaat qiling. 24 soat ichida
+                    javob beramiz.</p>
+            </div>
+
+            <div class="row g-5">
+                <div class="col-5">
+                    <div class="d-flex mb-4">
+                        <div class="bg-light p-3 rounded-3 text-warning me-3">
+                            <i class="bi bi-geo-alt-fill fs-3"></i>
+                        </div>
+                        <div>
+                            <h5 class="fw-bold mb-1">Manzil</h5>
+                            <p class="text-secondary">Toshkent sh., Mirzo Ulug'bek tumani, <br>Amir Temur ko'chasi,
+                                108-uy</p>
+                        </div>
+                    </div>
+                    <div class="d-flex mb-4">
+                        <div class="bg-light p-3 rounded-3 text-warning me-3">
+                            <i class="bi bi-telephone-fill fs-3"></i>
+                        </div>
+                        <div>
+                            <h5 class="fw-bold mb-1">Telefon</h5>
+                            <p class="text-secondary ">+998 90 123 45 67 <br>+998 71 234 56 78</p>
+                        </div>
+                    </div>
+                    <div class="d-flex mb-4">
+                        <div class="bg-light p-3 rounded-3 text-warning me-3">
+                            <i class="bi bi-envelope-fill fs-3"></i>
+                        </div>
+                        <div>
+                            <h5 class="fw-bold mb-1">Email</h5>
+                            <p class="text-secondary ">info@techvision.uz <br>sales@techvision.uz</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-7">
+                    <form class="bg-light p-4 rounded-4 shadow">
+                        <div class="row g-3">
+                            <div class="col-6">
+                                <label class="form-label fw-bold">Ismingiz *</label>
+                                <input type="text" class="form-control" placeholder="Ismingiz">
+                            </div>
+                            <div class="col-6">
+                                <label class="form-label fw-bold ">Familiyangiz</label>
+                                <input type="text" class="form-control" placeholder="Familiyangiz">
+                            </div>
+                            <div class="col-6">
+                                <label class="form-label fw-bold ">Email *</label>
+                                <input type="email" class="form-control" placeholder="email@example.com">
+                            </div>
+                            <div class="col-6">
+                                <label class="form-label fw-bold ">Telefon *</label>
+                                <input type="tel" class="form-control" placeholder="+998 90 000 00 00">
+                            </div>
+
+
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 
 </html>
